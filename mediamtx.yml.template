@@ -1,0 +1,14 @@
+logLevel: info
+
+rtmp: true
+rtmpAddress: :1935
+rtsp: true
+rtspAddress: 127.0.0.1:8554
+
+# The stream path is generated at startup from STREAM_KEY.
+# OBS should publish to /live/<STREAM_KEY>.
+paths:
+  live_PLACEHOLDER:
+    source: publisher
+    runOnAvailable: /relay.sh
+    runOnAvailableRestart: yes
